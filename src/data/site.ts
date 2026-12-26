@@ -278,10 +278,10 @@ export const sourceReferences = [
   },
   {
     tag: "天氣資料",
-    title: "即時天氣與未來預報",
-    meta: "自動更新",
-    note: "天氣資訊為自動更新資料，僅供行程安排參考；颱風、豪雨與臨時管制請以中央氣象署與現場公告為準。",
-    url: "https://www.cwa.gov.tw/",
+    title: "官方天氣預報",
+    meta: "外部官方連結",
+    note: "請在中央氣象署鄉鎮預報頁選擇桃園市桃園區。颱風、豪雨與臨時管制請以官方與現場公告為準。",
+    url: "https://www.cwa.gov.tw/V8/C/W/Town/index.html",
     linkText: "前往中央氣象署"
   }
 ];

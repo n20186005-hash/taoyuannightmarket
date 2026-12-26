@@ -1,4 +1,4 @@
-const CACHE = "tynm-shell-v1";
+const CACHE = "tynm-shell-v2";
 const SHELL = ["/", "/about/", "/privacy/", "/favicon.svg", "/site.webmanifest", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
